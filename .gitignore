@@ -1,0 +1,15 @@
+# Python cache
+_pycache_/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# macOS files
+.DS_Store
+
+# Windows thumbnail cache
+Thumbs.db
